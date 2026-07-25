@@ -1,0 +1,1 @@
+2026/04/06 23:00:26 CRITICAL: Can't set -v and --log-level
